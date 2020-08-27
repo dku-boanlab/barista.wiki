@@ -1,6 +1,6 @@
 ## Socket binding errors of zmq_bind in micro-kernel mode.
 
-You can experience below error messages, if you use TCP ports which ranges are among 6011, 6021, 6031, 6041 (it may arise when you use ssh -Y option).
+You can experience below error messages in executing the micro-kernel mode, if you use TCP ports which ranges are among 6011, 6021, 6031, 6041 (it may arise when you use ssh -Y option).
 
 ```
 l2-learning_1  | main: Activated l2_learning
