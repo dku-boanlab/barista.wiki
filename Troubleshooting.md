@@ -12,4 +12,5 @@ l2-learning_1  | L2 learning application is terminated
 ```
 
 They may conflict with Barista's message queues, which are used for communication of containerized applications.
+
 Please turn off the ssh option, or change the communication ports.
